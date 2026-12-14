@@ -1,0 +1,78 @@
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Node Modules
+node_modules/
+*/node_modules/
+
+# Build Output
+dist/
+build/
+*/dist/
+*/build/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Editor Directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+*.pid
+*.seed
+*.pid.lock
+.cache
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# Database
+*.sql~
+*.backup
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Claude/AI Assistant
+.claude/
+
+# Kiro
+.kiro/
+
+# Local development
+Desktop/
+
+# Images (users will add their own logos)
+# But keep the example/placeholder
+*.png
+!placeholder-logo.png
+
+# Documents specific to original barangay
+*bakilid*
+*Bakilid*
+*BAKILID*
