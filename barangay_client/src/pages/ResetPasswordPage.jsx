@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { Eye, EyeOff, Lock, CheckCircle, AlertCircle, XCircle } from "lucide-react";
 import axios from "axios";
-import bakilidLogo from "../assets/bakilidlogo.png";
+import barangayLogo from "../assets/barangaylogo.png";
 
 export default function ResetPasswordPage() {
   const [searchParams] = useSearchParams();
@@ -113,12 +113,12 @@ export default function ResetPasswordPage() {
         <div className="w-full max-w-md">
           <div className="text-center mb-8">
             <img
-              src={bakilidLogo}
-              alt="Barangay Bakilid"
+              src={barangayLogo}
+              alt="Your Barangay"
               className="h-16 mx-auto mb-4"
             />
             <h1 className="text-xl font-bold text-neutral-950">
-              Barangay Bakilid
+              Your Barangay
             </h1>
             <p className="text-sm text-neutral-500">Smart System</p>
           </div>
@@ -164,12 +164,12 @@ export default function ResetPasswordPage() {
         <div className="w-full max-w-md">
           <div className="text-center mb-8">
             <img
-              src={bakilidLogo}
-              alt="Barangay Bakilid"
+              src={barangayLogo}
+              alt="Your Barangay"
               className="h-16 mx-auto mb-4"
             />
             <h1 className="text-xl font-bold text-neutral-950">
-              Barangay Bakilid
+              Your Barangay
             </h1>
             <p className="text-sm text-neutral-500">Smart System</p>
           </div>
@@ -207,12 +207,12 @@ export default function ResetPasswordPage() {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <img
-            src={bakilidLogo}
-            alt="Barangay Bakilid"
+            src={barangayLogo}
+            alt="Your Barangay"
             className="h-16 mx-auto mb-4"
           />
           <h1 className="text-xl font-bold text-neutral-950">
-            Barangay Bakilid
+            Your Barangay
           </h1>
           <p className="text-sm text-neutral-500">Smart System</p>
         </div>

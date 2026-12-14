@@ -216,7 +216,7 @@ export default function AnnouncementPost({
             <div>
               <div className="flex items-center gap-1.5 flex-wrap">
                 <span className="font-bold text-slate-900 text-sm leading-tight">
-                  Barangay Bakilid
+                  Your Barangay
                 </span>
                 {/* Official badge */}
                 <span className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-blue-600 text-white text-[10px] font-semibold">

@@ -62,7 +62,7 @@ router.get('/', async (req, res) => {
         
         const healthData = {
             status: 'healthy',
-            service: 'Barangay Bakilid API',
+            service: 'Barangay Smart System API',
             version: '1.0.0',
             environment: process.env.NODE_ENV || 'development',
             timestamp: new Date().toISOString(),
@@ -85,7 +85,7 @@ router.get('/', async (req, res) => {
         // Database connection failed
         const healthData = {
             status: 'unhealthy',
-            service: 'Barangay Bakilid API',
+            service: 'Barangay Smart System API',
             timestamp: new Date().toISOString(),
             database: {
                 status: 'disconnected',

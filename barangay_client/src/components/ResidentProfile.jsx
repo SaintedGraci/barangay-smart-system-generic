@@ -216,7 +216,7 @@ export default function ResidentProfile({ user }) {
               </div>
 
               <p className="mt-3 text-xs sm:text-sm text-emerald-100/90 leading-relaxed">
-                Official resident dashboard for Barangay Bakilid. Keep your personal profile and documentation status current.
+                Official resident dashboard for Your Barangay. Keep your personal profile and documentation status current.
               </p>
             </div>
           </div>
@@ -336,7 +336,7 @@ export default function ResidentProfile({ user }) {
                     <div>
                       <p className="font-bold text-sm text-emerald-900">Verified Resident</p>
                       <p className="text-xs text-emerald-700 mt-0.5">
-                        Your account has been officially verified by Barangay Bakilid staff.
+                        Your account has been officially verified by Your Barangay staff.
                       </p>
                     </div>
                   </div>

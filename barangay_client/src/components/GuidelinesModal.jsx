@@ -27,7 +27,7 @@ const GUIDELINES_CONTENT = {
         icon: BookOpen,
         content: [
           {
-            title: 'Welcome to Barangay Bakilid System',
+            title: 'Welcome to Your Barangay System',
             steps: [
               'Your account gives you access to barangay services online',
               'You can request documents, file complaints, and view announcements',
@@ -284,7 +284,7 @@ const GUIDELINES_CONTENT = {
             steps: [
               'Check that ID is clear and readable',
               'Verify selfie matches ID photo',
-              'Confirm address is within Barangay Bakilid',
+              'Confirm address is within Your Barangay',
               'Look for signs of document tampering',
               'Reject if information is inconsistent',
             ]

@@ -2,7 +2,7 @@ import { useState, useRef } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { Eye, EyeOff, Lock, User, ArrowRight, ShieldCheck } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
-import bakilidLogo from "../assets/bakilidlogo.png";
+import barangayLogo from "../assets/barangaylogo.png";
 import { Turnstile } from "@marsidev/react-turnstile";
 import { TurnstileDebug } from "../components/TurnstileDebug";
 import { TURNSTILE_SITE_KEY, isTurnstileAvailable } from "../config/turnstile";
@@ -74,10 +74,10 @@ export default function LoginPage() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <button onClick={() => navigate("/")} className="flex items-center gap-3 group">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-neutral-200 bg-white p-1 shadow-xs transition group-hover:border-neutral-300">
-              <img src={bakilidLogo} alt="Bakilid Logo" className="h-full w-full object-contain" />
+              <img src={barangayLogo} alt="Your Barangay Logo" className="h-full w-full object-contain" />
             </div>
             <div className="text-left">
-              <p className="text-sm font-semibold tracking-tight text-neutral-900">Barangay Bakilid</p>
+              <p className="text-sm font-semibold tracking-tight text-neutral-900">Your Barangay</p>
               <p className="text-[11px] font-medium text-neutral-500">Resident Portal</p>
             </div>
           </button>
@@ -232,7 +232,7 @@ export default function LoginPage() {
 
       {/* Footer */}
       <footer className="py-4 text-center text-xs text-neutral-400 border-t border-neutral-200/60 bg-white/50">
-        &copy; 2026 Barangay Bakilid. All rights reserved.
+        &copy; 2026 Your Barangay. All rights reserved.
       </footer>
     </div>
   );

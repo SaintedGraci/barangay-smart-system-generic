@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft, Shield, Clock, Building2 } from "lucide-react";
-import bakilidLogo from "../assets/bakilidlogo.png";
+import barangayLogo from "../assets/barangaylogo.png";
 
 export default function PrivacyPolicy() {
   const navigate = useNavigate();
@@ -13,10 +13,10 @@ export default function PrivacyPolicy() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white border border-slate-200 shadow-md p-2">
-                <img src={bakilidLogo} alt="Bakilid Logo" className="w-full h-full object-contain" />
+                <img src={barangayLogo} alt="Your Barangay Logo" className="w-full h-full object-contain" />
               </div>
               <div>
-                <span className="text-xl font-bold text-slate-900">Barangay Bakilid</span>
+                <span className="text-xl font-bold text-slate-900">Your Barangay</span>
                 <p className="text-xs text-slate-500">Privacy Policy</p>
               </div>
             </div>
@@ -70,8 +70,8 @@ export default function PrivacyPolicy() {
                 <h2 className="text-2xl font-bold text-slate-900">Introduction</h2>
               </div>
               <p className="text-slate-700 leading-relaxed pl-11">
-                Barangay Bakilid is committed to protecting your privacy. This Privacy Policy explains how we collect, 
-                use, disclose, and safeguard your information when you use the Barangay Bakilid Smart System.
+                Your Barangay is committed to protecting your privacy. This Privacy Policy explains how we collect, 
+                use, disclose, and safeguard your information when you use the Your Barangay Smart System.
               </p>
             </section>
 
@@ -158,10 +158,10 @@ export default function PrivacyPolicy() {
               <div className="pl-11 bg-purple-50 rounded-xl p-6 border border-purple-200">
                 <p className="text-slate-700 leading-relaxed mb-3">For privacy concerns or questions:</p>
                 <div className="space-y-2 text-slate-700">
-                  <p className="font-semibold">Barangay Bakilid Office</p>
-                  <p>Email: barangaybakilid@gov.ph</p>
+                  <p className="font-semibold">Your Barangay Office</p>
+                  <p>Email: barangayYour Barangay@gov.ph</p>
                   <p>Phone: (Contact Number)</p>
-                  <p>Address: Barangay Bakilid, Mandaue City</p>
+                  <p>Address: Your Barangay, Mandaue City</p>
                 </div>
               </div>
             </section>

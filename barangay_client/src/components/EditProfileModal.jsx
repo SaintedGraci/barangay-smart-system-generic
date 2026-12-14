@@ -37,8 +37,8 @@ function EditProfileModal({ isOpen, onClose, profileData, onUpdate }) {
     }
   };
 
-  // Check if email is default bakilid.local
-  const isDefaultEmail = formData.email?.endsWith('@bakilid.local');
+  // Check if email is default Your Barangay.local
+  const isDefaultEmail = formData.email?.endsWith('@Your Barangay.local');
 
   return (
     <div className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50 p-4">
@@ -63,7 +63,7 @@ function EditProfileModal({ isOpen, onClose, profileData, onUpdate }) {
 
           {isDefaultEmail ? (
             <div className="bg-blue-50 border border-blue-200 text-blue-800 px-4 py-3 rounded-lg text-sm">
-              💡 You can add your personal email address to replace the default @bakilid.local email
+              💡 You can add your personal email address to replace the default @Your Barangay.local email
             </div>
           ) : null}
 

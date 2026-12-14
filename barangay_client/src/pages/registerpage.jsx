@@ -4,7 +4,7 @@ import {
   Eye, EyeOff, User, Mail, ArrowRight, ArrowLeft, ShieldCheck, Upload, 
   CheckCircle, Calendar, Phone, MapPin, Home, AlertCircle, Check, Camera 
 } from "lucide-react";
-import bakilidLogo from "../assets/bakilidlogo.png";
+import barangayLogo from "../assets/barangaylogo.png";
 import axios from "axios";
 import { Turnstile } from "@marsidev/react-turnstile";
 import { TURNSTILE_SITE_KEY, isTurnstileAvailable } from "../config/turnstile";
@@ -487,7 +487,9 @@ export default function RegisterPage() {
     setIsLoading(true);
     setError("");
 
-    if (!turnstileToken) {
+    // Skip Turnstile validation in development
+    const isDevelopment = import.meta.env.VITE_NODE_ENV === 'development' || import.meta.env.DEV;
+    if (!isDevelopment && !turnstileToken) {
       setError("Please complete the verification challenge");
       setIsLoading(false);
       return;
@@ -496,7 +498,7 @@ export default function RegisterPage() {
     try {
       const submitData = new FormData();
       submitData.append('username', formData.username);
-      submitData.append('email', formData.gmail || `${formData.username}@bakilid.local`);
+      submitData.append('email', formData.gmail || `${formData.username}@example.local`);
       submitData.append('password', formData.password);
       submitData.append('firstName', formData.firstName);
       submitData.append('middleName', formData.middleName);
@@ -509,9 +511,10 @@ export default function RegisterPage() {
       submitData.append('validId', formData.validId);
       submitData.append('proofOfResidency', formData.proofOfResidency);
       submitData.append('selfie', formData.selfie);
-      submitData.append('turnstileToken', turnstileToken);
+      submitData.append('turnstileToken', turnstileToken || 'test-bypass-token');
 
-      const response = await axios.post(`${import.meta.env.VITE_API_URL || 'http://localhost:5000/api'}/auth/register`, submitData, {
+      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+      const response = await axios.post(`${API_URL}/auth/register`, submitData, {
         headers: { 'Content-Type': 'multipart/form-data' }
       });
 
@@ -635,7 +638,7 @@ export default function RegisterPage() {
                       {formData.houseNo}, {formData.street}
                     </p>
                     <p className="text-slate-600 mt-1">{formData.purok}</p>
-                    <p className="text-slate-500 text-xs mt-1">Barangay Bakilid, Mandaue City</p>
+                    <p className="text-slate-500 text-xs mt-1">Your Barangay, Mandaue City</p>
                   </div>
                 </div>
               </div>
@@ -880,8 +883,9 @@ export default function RegisterPage() {
                     setError("");
 
                     try {
+                      const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
                       const response = await axios.post(
-                        `${import.meta.env.VITE_API_URL || 'http://localhost:5000/api'}/auth/verify-email`,
+                        `${API_URL}/auth/verify-email`,
                         {
                           email: formData.gmail,
                           code: verificationCode
@@ -1047,10 +1051,10 @@ export default function RegisterPage() {
             className="flex items-center gap-2 sm:gap-3 group"
           >
             <div className="flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-lg bg-white border border-slate-200 p-2 transition-all group-hover:border-slate-300">
-              <img src={bakilidLogo} alt="Bakilid Logo" className="w-full h-full object-contain" />
+              <img src={barangayLogo} alt="Your Barangay Logo" className="w-full h-full object-contain" />
             </div>
             <div>
-              <span className="text-lg sm:text-xl font-semibold text-slate-900">Barangay Bakilid</span>
+              <span className="text-lg sm:text-xl font-semibold text-slate-900">Your Barangay</span>
               <p className="text-[10px] sm:text-xs text-slate-500">Registration Portal</p>
             </div>
           </button>
@@ -1073,8 +1077,8 @@ export default function RegisterPage() {
             <div className="flex justify-center mb-4 sm:mb-6">
               <div className="h-20 w-20 sm:h-24 sm:w-24 rounded-lg bg-white border-2 border-slate-200 p-3 sm:p-4 shadow-sm">
                 <img 
-                  src={bakilidLogo} 
-                  alt="Barangay Bakilid Logo" 
+                  src={barangayLogo} 
+                  alt="Your Barangay Logo" 
                   className="w-full h-full object-contain"
                 />
               </div>
@@ -1696,7 +1700,7 @@ export default function RegisterPage() {
         {/* Footer */}
         <div className="mt-12 pt-8 border-t border-slate-200">
           <div className="flex items-center justify-between text-sm">
-            <p className="text-slate-500">© 2026 Barangay Bakilid. All rights reserved.</p>
+            <p className="text-slate-500">© 2026 Your Barangay. All rights reserved.</p>
             <div className="flex items-center gap-2 text-slate-600">
               <ShieldCheck className="h-4 w-4" />
               <span className="font-medium">Secure & Encrypted</span>
@@ -1707,3 +1711,5 @@ export default function RegisterPage() {
     </div>
   );
 }
+
+

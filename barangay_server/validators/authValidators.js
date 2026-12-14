@@ -104,7 +104,7 @@ export const loginValidation = [
         .notEmpty().withMessage('Password is required'),
     
     body('turnstileToken')
-        .notEmpty().withMessage('Verification token is required')
+        .optional() // Make optional so SKIP_TURNSTILE can bypass
         .isString().withMessage('Invalid verification token')
 ];
 

@@ -17,7 +17,7 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import bakilidLogo from '../assets/bakilidlogo.png';
+import barangayLogo from '../assets/barangaylogo.png';
 
 const services = [
   {
@@ -128,10 +128,10 @@ export const LandingPage = () => {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <a href="#home" onClick={(e) => handleNavClick(e, '#home')} className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200/80 bg-white p-1.5 shadow-sm">
-              <img src={bakilidLogo} alt="Bakilid Logo" className="h-full w-full object-contain" />
+              <img src={barangayLogo} alt="Your Barangay Logo" className="h-full w-full object-contain" />
             </div>
             <div className="hidden sm:block">
-              <p className="text-sm font-semibold tracking-tight text-slate-900">Barangay Bakilid</p>
+              <p className="text-sm font-semibold tracking-tight text-slate-900">Your Barangay</p>
               <p className="text-xs font-medium text-blue-600">Smart Document System</p>
             </div>
           </a>
@@ -214,7 +214,7 @@ export const LandingPage = () => {
                   <span className="relative inline-flex h-2 w-2 rounded-full bg-blue-500" />
                 </span>
                 <Sparkles className="h-3.5 w-3.5" />
-                Digital services for Barangay Bakilid
+                Digital services for Your Barangay
               </div>
 
               <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]">
@@ -268,7 +268,7 @@ export const LandingPage = () => {
                     <span className="h-2.5 w-2.5 rounded-full bg-amber-400/80" />
                     <span className="h-2.5 w-2.5 rounded-full bg-emerald-400/80" />
                   </div>
-                  <span className="flex-1 text-center text-xs font-medium text-slate-400">portal.barangay-bakilid.gov</span>
+                  <span className="flex-1 text-center text-xs font-medium text-slate-400">portal.barangay-Your Barangay.gov</span>
                 </div>
 
                 <div className="space-y-3 p-4 sm:p-5">
@@ -460,7 +460,7 @@ export const LandingPage = () => {
               Ready to skip the queue?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-lg text-slate-400">
-              Join residents already using Barangay Bakilid&apos;s digital portal for faster, transparent government services.
+              Join residents already using Your Barangay&apos;s digital portal for faster, transparent government services.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <button
@@ -488,10 +488,10 @@ export const LandingPage = () => {
             <div className="lg:col-span-2">
               <div className="flex items-center gap-3">
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white p-1.5 shadow-sm">
-                  <img src={bakilidLogo} alt="Bakilid Logo" className="h-full w-full object-contain" />
+                  <img src={barangayLogo} alt="Your Barangay Logo" className="h-full w-full object-contain" />
                 </div>
                 <div>
-                  <p className="font-semibold text-slate-900">Barangay Bakilid</p>
+                  <p className="font-semibold text-slate-900">Your Barangay</p>
                   <p className="text-xs text-slate-500">Smart Document System</p>
                 </div>
               </div>
@@ -527,18 +527,18 @@ export const LandingPage = () => {
                 </li>
                 <li className="flex items-center gap-2.5">
                   <Mail className="h-4 w-4 shrink-0 text-slate-400" />
-                  bakilid@barangay.gov.ph
+                  Your Barangay@barangay.gov.ph
                 </li>
                 <li className="flex items-start gap-2.5">
                   <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-slate-400" />
-                  Barangay Bakilid, City Hall
+                  Your Barangay, City Hall
                 </li>
               </ul>
             </div>
           </div>
 
           <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 pt-8 sm:flex-row">
-            <p className="text-sm text-slate-500">&copy; 2026 Barangay Bakilid. All rights reserved.</p>
+            <p className="text-sm text-slate-500">&copy; 2026 Your Barangay. All rights reserved.</p>
             <p className="text-xs text-slate-400">Built for transparent, citizen-first governance</p>
           </div>
         </div>

@@ -1,5 +1,5 @@
 // Turnstile Configuration
-// Priority: Environment Variable > Hardcoded Production Key > Test Key
+// Priority: Environment Variable > Hardcoded Production Key > Test Key (Local Dev) > Disabled
 
 const getTurnstileSiteKey = () => {
   // 1. Try environment variable first (best practice)
@@ -23,12 +23,16 @@ const getTurnstileSiteKey = () => {
     return PRODUCTION_SITE_KEY;
   }
   
-  // 3. Fallback to test key for development
+  // 3. Local development - Turnstile is OPTIONAL
   if (import.meta.env.DEV) {
-    console.log('⚠️  Using test Turnstile key');
+    console.log('🔓 Turnstile DISABLED for local development');
+    return null; // No Turnstile in local dev
   }
+  
+  // 4. Fallback to test key for staging
   return '1x00000000000000000000AA';
 };
 
 export const TURNSTILE_SITE_KEY = getTurnstileSiteKey();
-export const isTurnstileAvailable = TURNSTILE_SITE_KEY && TURNSTILE_SITE_KEY.length > 10;
+// In development, Turnstile is optional (can be null)
+export const isTurnstileAvailable = import.meta.env.PROD ? (TURNSTILE_SITE_KEY && TURNSTILE_SITE_KEY.length > 10) : false;

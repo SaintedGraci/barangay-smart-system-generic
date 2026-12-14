@@ -41,7 +41,7 @@ import ResidentProfile from '../components/ResidentProfile';
 import ResidentRequestsTab from '../components/ResidentRequestsTab';
 import ResidentComplaintsTab from '../components/ResidentComplaintsTab';
 import AnnouncementPost from '../components/AnnouncementPost';
-import bakilidLogo from '../assets/bakilidlogo.png';
+import barangayLogo from '../assets/barangaylogo.png';
 
 function DashboardModal({ isOpen, onClose, title, subtitle, icon: Icon, children, maxWidth = 'max-w-md' }) {
   if (!isOpen) return null;
@@ -110,7 +110,7 @@ const ESSENTIAL_HOTLINES = [
   },
   {
     id: 'barangay',
-    name: 'Barangay Bakilid Hall',
+    name: 'Your Barangay Hall',
     number: '(032) 345-1234',
     description: 'Tanod, local concerns, barangay certificates, and community assistance.',
     available: 'Mon–Sat, 8AM–5PM',
@@ -490,10 +490,10 @@ export default function Dashboard() {
           <div className="flex items-center justify-between border-b border-slate-200/70 p-3 sm:p-4">
             <div className="flex items-center gap-2 sm:gap-3">
               <div className="flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-xl border border-slate-200 bg-white p-1 shadow-sm">
-                <img src={bakilidLogo} alt="Bakilid Logo" className="h-full w-full object-contain" />
+                <img src={barangayLogo} alt="Your Barangay Logo" className="h-full w-full object-contain" />
               </div>
               <div>
-                <span className="text-xs sm:text-sm font-bold text-slate-900">Barangay Bakilid</span>
+                <span className="text-xs sm:text-sm font-bold text-slate-900">Your Barangay</span>
                 <p className="text-[10px] sm:text-xs font-medium text-blue-600">Resident Portal</p>
               </div>
             </div>
@@ -797,7 +797,7 @@ export default function Dashboard() {
 
                 <div className="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm xl:col-span-1">
                   <h3 className="text-lg font-bold text-slate-900">Recent Announcements</h3>
-                  <p className="mt-1 text-sm text-slate-500">Latest from Barangay Bakilid</p>
+                  <p className="mt-1 text-sm text-slate-500">Latest from Your Barangay</p>
                   {announcements.length === 0 ? (
                     <p className="mt-6 text-sm text-slate-500">No announcements yet.</p>
                   ) : (
@@ -837,7 +837,7 @@ export default function Dashboard() {
               <div className="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6">
                 <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">Barangay Announcements</h2>
                 <p className="mt-2 text-sm sm:text-base text-slate-600">
-                  Stay updated with the latest news and information from Barangay Bakilid.
+                  Stay updated with the latest news and information from Your Barangay.
                 </p>
               </div>
               
@@ -849,7 +849,7 @@ export default function Dashboard() {
                     </div>
                     <h3 className="text-lg font-bold text-slate-900 mb-2">No announcements yet</h3>
                     <p className="text-sm text-slate-600">
-                      There are currently no published announcements from Barangay Bakilid.
+                      There are currently no published announcements from Your Barangay.
                     </p>
                   </div>
                 ) : (

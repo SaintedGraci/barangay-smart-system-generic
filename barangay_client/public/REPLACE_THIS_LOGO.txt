@@ -1,0 +1,28 @@
+🎨 LOGO REPLACEMENT REQUIRED
+
+The file "bakilidlogo.png" in this directory is a placeholder from the original Barangay Bakilid implementation.
+
+TO CUSTOMIZE FOR YOUR BARANGAY:
+
+1. Replace "bakilidlogo.png" with YOUR barangay's logo
+2. Keep the same filename: "bakilidlogo.png" 
+   OR update all references in the code
+
+RECOMMENDED LOGO SPECIFICATIONS:
+- Format: PNG with transparent background
+- Size: 512x512 pixels (minimum)
+- File size: Under 100KB
+- Square aspect ratio (1:1)
+
+FILES THAT USE THE LOGO:
+- src/pages/landingpage.jsx
+- src/pages/loginpage.jsx
+- src/pages/adminlogin.jsx
+- src/pages/registerpage.jsx
+- src/pages/ForgotAccountPage.jsx
+- src/pages/ResetPasswordPage.jsx
+- src/pages/termsofservice.jsx
+- src/pages/privacypolicy.jsx
+
+For detailed instructions, see:
+public/LOGO_INSTRUCTIONS.md

@@ -2,7 +2,7 @@ import { useState, useRef } from "react";
 import { useNavigate } from "react-router-dom";
 import { User, ArrowRight, Eye, EyeOff, Lock, ShieldCheck } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
-import bakilidLogo from "../assets/bakilidlogo.png";
+import barangayLogo from "../assets/barangaylogo.png";
 import { Turnstile } from "@marsidev/react-turnstile";
 import { TURNSTILE_SITE_KEY, isTurnstileAvailable } from "../config/turnstile";
 
@@ -75,10 +75,10 @@ export default function AdminLogin() {
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <button onClick={() => navigate("/")} className="flex items-center gap-3 group">
             <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-neutral-200 bg-white p-1 shadow-xs transition group-hover:border-neutral-300">
-              <img src={bakilidLogo} alt="Bakilid Logo" className="h-full w-full object-contain" />
+              <img src={barangayLogo} alt="Your Barangay Logo" className="h-full w-full object-contain" />
             </div>
             <div className="text-left">
-              <p className="text-sm font-semibold tracking-tight text-neutral-900">Barangay Bakilid</p>
+              <p className="text-sm font-semibold tracking-tight text-neutral-900">Your Barangay</p>
               <p className="text-[11px] font-medium text-blue-600">Admin Console</p>
             </div>
           </button>
@@ -136,7 +136,7 @@ export default function AdminLogin() {
                     type="email"
                     required
                     disabled={isLoading}
-                    placeholder="admin@bakilid.gov.ph"
+                    placeholder="admin@Your Barangay.gov.ph"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     className="w-full rounded-xl border border-neutral-200 bg-white px-4 py-3 text-sm text-neutral-950 placeholder:text-neutral-400 outline-none transition focus:border-neutral-950 focus:ring-1 focus:ring-neutral-950 disabled:opacity-50"
@@ -225,7 +225,7 @@ export default function AdminLogin() {
 
       {/* Footer */}
       <footer className="py-4 text-center text-xs text-neutral-400 border-t border-neutral-200/60 bg-white/50">
-        &copy; 2026 Barangay Bakilid Administrative Console.
+        &copy; 2026 Your Barangay Administrative Console.
       </footer>
     </div>
   );

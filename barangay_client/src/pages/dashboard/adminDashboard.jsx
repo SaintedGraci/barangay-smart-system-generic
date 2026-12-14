@@ -43,7 +43,7 @@ import AnalyticsTab from './AnalyticsTab';
 import UserManagementTab from './UserManagementTab';
 import ArchivesTab from './ArchivesTab';
 import AdminLayout from '../../layouts/AdminLayout';
-import bakilidLogo from '../../assets/bakilidlogo.png';
+import barangayLogo from '../../assets/barangaylogo.png';
 import AnnouncementFeed from '../../components/AnnouncementFeed';
 
 const STATUS_OPTIONS = ['Pending', 'Processing', 'Ready for Release', 'Claimed', 'Rejected'];
@@ -1154,7 +1154,7 @@ export default function AdminDashboard() {
                       Barangay Operations Control
                     </div>
                     <h3 className="mt-5 max-w-2xl text-3xl font-bold tracking-tight text-slate-950">
-                      A cleaner command center for Bakilid services
+                      A cleaner command center for Your Barangay services
                     </h3>
                     <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600">
                       Track document requests, verify residents, publish announcements, and monitor system activity from one organized workspace.
@@ -2593,7 +2593,7 @@ export default function AdminDashboard() {
                   value={newResidentData.address}
                   onChange={handleInputChange}
                   rows={3}
-                  placeholder="Complete address in Barangay Bakilid"
+                  placeholder="Complete address in Your Barangay"
                 />
               </div>
             </div>

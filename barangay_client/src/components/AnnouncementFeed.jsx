@@ -117,7 +117,7 @@ export default function AnnouncementFeed({
                   Announcements
                 </h1>
                 <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
-                  Latest news & updates from Barangay Bakilid
+                  Latest news & updates from Your Barangay
                 </p>
               </div>
             </div>

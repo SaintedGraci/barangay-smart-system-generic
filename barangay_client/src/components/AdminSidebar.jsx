@@ -1,5 +1,5 @@
 import { LogOut, X } from 'lucide-react';
-import bakilidLogo from '../assets/bakilidlogo.png';
+import barangayLogo from '../assets/barangaylogo.png';
 
 export default function AdminSidebar({
   isOpen,
@@ -38,10 +38,10 @@ export default function AdminSidebar({
         <div className="flex items-center justify-between border-b border-slate-100 px-5 py-4">
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 p-1">
-              <img src={bakilidLogo} alt="Bakilid Logo" className="h-full w-full object-contain" />
+              <img src={barangayLogo} alt="Your Barangay Logo" className="h-full w-full object-contain" />
             </div>
             <div>
-              <h1 className="text-sm font-bold text-slate-950">Barangay Bakilid</h1>
+              <h1 className="text-sm font-bold text-slate-950">Your Barangay</h1>
               <p className="text-xs font-medium text-blue-700">Admin Portal</p>
             </div>
           </div>
@@ -77,16 +77,16 @@ function SidebarContent({ isOpen, activeTab, menuItems, user, onTabChange, onLog
         {isOpen ? (
           <div className="flex items-center gap-3">
             <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 p-1">
-              <img src={bakilidLogo} alt="Bakilid Logo" className="h-full w-full object-contain" />
+              <img src={barangayLogo} alt="Your Barangay Logo" className="h-full w-full object-contain" />
             </div>
             <div>
-              <h1 className="text-sm font-bold text-slate-950">Barangay Bakilid</h1>
+              <h1 className="text-sm font-bold text-slate-950">Your Barangay</h1>
               <p className="text-xs font-medium text-blue-700">Admin Portal</p>
             </div>
           </div>
         ) : (
           <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-slate-50 p-1 mx-auto">
-            <img src={bakilidLogo} alt="Bakilid Logo" className="h-full w-full object-contain" />
+            <img src={barangayLogo} alt="Your Barangay Logo" className="h-full w-full object-contain" />
           </div>
         )}
       </div>

@@ -7,6 +7,10 @@ import Official from "./models/official.js";
 
 dotenv.config();
 
+// Get barangay info from environment variables
+const BARANGAY_EMAIL_DOMAIN = process.env.BARANGAY_EMAIL || "contact@yourbarangay.gov.ph";
+const emailDomain = BARANGAY_EMAIL_DOMAIN.split('@')[1] || 'yourbarangay.gov.ph';
+
 async function seedDatabase() {
     try {
         console.log("🌱 Starting database seeding...");
@@ -21,20 +25,22 @@ async function seedDatabase() {
 
         // Create Admin User
         const adminPassword = await bcryptjs.hash("admin123", 10);
+        const adminEmail = process.env.ADMIN_EMAIL || `admin@${emailDomain}`;
         const [adminUser, adminCreated] = await User.findOrCreate({
-            where: { email: "admin@bakilid.gov.ph" },
+            where: { email: adminEmail },
             defaults: {
                 username: "admin",
-                email: "admin@bakilid.gov.ph",
+                email: adminEmail,
                 password: adminPassword,
                 role: "admin",
+                status: "active",
                 isVerified: true
             }
         });
 
         if (adminCreated) {
             console.log("✅ Admin user created");
-            console.log("   Email: admin@bakilid.gov.ph");
+            console.log(`   Email: ${adminEmail}`);
             console.log("   Password: admin123");
         } else {
             console.log("ℹ️  Admin user already exists");
@@ -42,20 +48,22 @@ async function seedDatabase() {
 
         // Create Captain User
         const captainPassword = await bcryptjs.hash("captain123", 10);
+        const captainEmail = `captain@${emailDomain}`;
         const [captainUser, captainCreated] = await User.findOrCreate({
-            where: { email: "captain@bakilid.gov.ph" },
+            where: { email: captainEmail },
             defaults: {
                 username: "captain",
-                email: "captain@bakilid.gov.ph",
+                email: captainEmail,
                 password: captainPassword,
                 role: "captain",
+                status: "active",
                 isVerified: true
             }
         });
 
         if (captainCreated) {
             console.log("✅ Captain user created");
-            console.log("   Email: captain@bakilid.gov.ph");
+            console.log(`   Email: ${captainEmail}`);
             console.log("   Password: captain123");
 
             // Create Official record for captain
@@ -76,20 +84,22 @@ async function seedDatabase() {
 
         // Create Secretary User
         const secretaryPassword = await bcryptjs.hash("secretary123", 10);
+        const secretaryEmail = `secretary@${emailDomain}`;
         const [secretaryUser, secretaryCreated] = await User.findOrCreate({
-            where: { email: "secretary@bakilid.gov.ph" },
+            where: { email: secretaryEmail },
             defaults: {
                 username: "secretary",
-                email: "secretary@bakilid.gov.ph",
+                email: secretaryEmail,
                 password: secretaryPassword,
                 role: "secretary",
+                status: "active",
                 isVerified: true
             }
         });
 
         if (secretaryCreated) {
             console.log("✅ Secretary user created");
-            console.log("   Email: secretary@bakilid.gov.ph");
+            console.log(`   Email: ${secretaryEmail}`);
             console.log("   Password: secretary123");
 
             // Create Official record for secretary
@@ -110,20 +120,22 @@ async function seedDatabase() {
 
         // Create Staff User
         const staffPassword = await bcryptjs.hash("staff123", 10);
+        const staffEmail = `staff@${emailDomain}`;
         const [staffUser, staffCreated] = await User.findOrCreate({
-            where: { email: "staff@bakilid.gov.ph" },
+            where: { email: staffEmail },
             defaults: {
                 username: "staff",
-                email: "staff@bakilid.gov.ph",
+                email: staffEmail,
                 password: staffPassword,
                 role: "staff",
+                status: "active",
                 isVerified: true
             }
         });
 
         if (staffCreated) {
             console.log("✅ Staff user created");
-            console.log("   Email: staff@bakilid.gov.ph");
+            console.log(`   Email: ${staffEmail}`);
             console.log("   Password: staff123");
 
             // Create Official record for staff

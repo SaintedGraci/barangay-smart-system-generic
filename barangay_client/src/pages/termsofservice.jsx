@@ -1,6 +1,6 @@
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft, FileText, Clock, Building2 } from "lucide-react";
-import bakilidLogo from "../assets/bakilidlogo.png";
+import barangayLogo from "../assets/barangaylogo.png";
 
 export default function TermsOfService() {
   const navigate = useNavigate();
@@ -13,10 +13,10 @@ export default function TermsOfService() {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-white border border-slate-200 shadow-md p-2">
-                <img src={bakilidLogo} alt="Bakilid Logo" className="w-full h-full object-contain" />
+                <img src={barangayLogo} alt="Your Barangay Logo" className="w-full h-full object-contain" />
               </div>
               <div>
-                <span className="text-xl font-bold text-slate-900">Barangay Bakilid</span>
+                <span className="text-xl font-bold text-slate-900">Your Barangay</span>
                 <p className="text-xs text-slate-500">Terms of Service</p>
               </div>
             </div>
@@ -53,7 +53,7 @@ export default function TermsOfService() {
                 </div>
                 <div className="flex items-center gap-2">
                   <Building2 className="h-4 w-4" />
-                  <span>Barangay Bakilid, Mandaue City</span>
+                  <span>Your Barangay, Mandaue City</span>
                 </div>
               </div>
             </div>
@@ -70,7 +70,7 @@ export default function TermsOfService() {
                 <h2 className="text-2xl font-bold text-slate-900">Acceptance of Terms</h2>
               </div>
               <p className="text-slate-700 leading-relaxed pl-11">
-                By accessing and using the Barangay Bakilid Smart System, you agree to be bound by these Terms of Service. 
+                By accessing and using the Your Barangay Smart System, you agree to be bound by these Terms of Service. 
                 If you do not agree to these terms, please do not use this platform.
               </p>
             </section>
@@ -109,7 +109,7 @@ export default function TermsOfService() {
               <p className="text-slate-700 leading-relaxed pl-11">
                 All registered accounts must be verified by Barangay administrators before gaining full access. 
                 The verification process includes review of submitted identification and proof of residency. 
-                Barangay Bakilid reserves the right to approve or reject any registration at its discretion.
+                Your Barangay reserves the right to approve or reject any registration at its discretion.
               </p>
             </section>
 
@@ -143,10 +143,10 @@ export default function TermsOfService() {
             {[
               { num: 5, title: 'Services Offered', content: 'The platform provides document request services, complaint filing, barangay announcements, official contact information, and real-time notifications.' },
               { num: 6, title: 'Document Requests', content: 'Document requests are subject to processing times and verification requirements. Payment must be completed before document release. We reserve the right to reject requests that do not meet requirements.' },
-              { num: 7, title: 'Intellectual Property', content: 'All content, logos, and materials on this platform are the property of Barangay Bakilid. You may not reproduce, distribute, or create derivative works without written permission.' },
-              { num: 8, title: 'Limitation of Liability', content: 'Barangay Bakilid is not liable for any damages arising from the use or inability to use this platform. The platform is provided "as is" without warranties of any kind.' },
+              { num: 7, title: 'Intellectual Property', content: 'All content, logos, and materials on this platform are the property of Your Barangay. You may not reproduce, distribute, or create derivative works without written permission.' },
+              { num: 8, title: 'Limitation of Liability', content: 'Your Barangay is not liable for any damages arising from the use or inability to use this platform. The platform is provided "as is" without warranties of any kind.' },
               { num: 9, title: 'Account Termination', content: 'We reserve the right to suspend or terminate accounts that violate these terms. You may also request account deletion by contacting barangay officials.' },
-              { num: 10, title: 'Modifications to Terms', content: 'Barangay Bakilid may update these Terms of Service at any time. Continued use after changes constitutes acceptance of the new terms.' }
+              { num: 10, title: 'Modifications to Terms', content: 'Your Barangay may update these Terms of Service at any time. Continued use after changes constitutes acceptance of the new terms.' }
             ].map((section) => (
               <section key={section.num} className="scroll-mt-20">
                 <div className="flex items-center gap-3 mb-4">
@@ -166,8 +166,8 @@ export default function TermsOfService() {
               <div className="pl-11 bg-slate-50 rounded-xl p-6 border border-slate-200">
                 <p className="text-slate-700 leading-relaxed mb-3">For questions about these Terms of Service, please contact:</p>
                 <div className="space-y-2 text-slate-700">
-                  <p className="font-semibold">Barangay Bakilid Office</p>
-                  <p>Email: barangaybakilid@gov.ph</p>
+                  <p className="font-semibold">Your Barangay Office</p>
+                  <p>Email: barangayYour Barangay@gov.ph</p>
                   <p>Phone: (Contact Number)</p>
                 </div>
               </div>

@@ -323,7 +323,7 @@ export default function AnalyticsTab() {
                   Analytics & Insights
                 </h1>
                 <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
-                  Real-time metrics, document trends, and resident demographics for Barangay Bakilid
+                  Real-time metrics, document trends, and resident demographics for Your Barangay
                 </p>
               </div>
             </div>
